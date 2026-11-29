@@ -1,15 +1,12 @@
 # bitcoinvisuals.github.io
 
-Статичный сайт лаунчера Bitcoin Visuals на GitHub Pages: `https://bitcoinvisuals.github.io/`.
+Статичный сайт лаунчера Bitcoin Visuals. Опубликован на GitHub Pages: `https://bitcoinvisuals.github.io/`.
 
-## Как опубликовать
+## Репозиторий
 
-1. Создай на GitHub репозиторий с именем `bitcoinvisuals.github.io` и сделай его публичным.
-2. Загрузи в него содержимое этой папки (без `.git` и без EXE).
-3. Открой **Settings → Pages** и выбери **Deploy from a branch** → `main` / `root` → Save.
-4. Через 1–2 минуты сайт будет доступен по адресу `https://bitcoinvisuals.github.io/`.
+Создан публичный репозиторий `bitcoinvisuals/bitcoinvisuals.github.io` в организации `bitcoinvisuals`. GitHub Pages включён с источником `main` / `root`.
 
-Файл `.nojekyll` уже создан — он отключает обработку Jekyll и сохраняет служебные файлы как есть.
+Файл `.nojekyll` отключает обработку Jekyll и сохраняет служебные файлы как есть.
 
 ## Скачивание лаунчера
 
@@ -17,7 +14,7 @@
 
 `https://github.com/bitcoinvisuals/bitcoinvisuals.github.io/releases/latest`
 
-Загрузи EXE в **Releases** этого репозитория. Если файл скачивается по прямой ссылке, замени `href` кнопки в `index.html` на неё.
+Релиз `v2.3` уже создан. Загрузи EXE в Assets этого релиза. Если файл будет скачиваться по прямой ссылке, замени `href` кнопки в `index.html` на неё.
 
 ## Если позже появится домен bitcoinvisuals.pro
 
