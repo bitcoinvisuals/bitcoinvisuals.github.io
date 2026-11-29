@@ -10,11 +10,11 @@
 
 ## Скачивание лаунчера
 
-Инсталлятор ~1 ГБ не хранится в репозитории. Кнопка «Скачать лаунчер» ведёт на:
+Инсталлятор ~1 ГБ не хранится в репозитории, но приложен к релизу `v2.3` в Assets. Кнопка «Скачать лаунчер» ведёт прямо на файл:
 
-`https://github.com/bitcoinvisuals/bitcoinvisuals.github.io/releases/latest`
+`https://github.com/bitcoinvisuals/bitcoinvisuals.github.io/releases/download/v2.3/BITCOIN.VISUALS.LAUNCHER.Installer.exe`
 
-Релиз `v2.3` уже создан. Загрузи EXE в Assets этого релиза. Если файл будет скачиваться по прямой ссылке, замени `href` кнопки в `index.html` на неё.
+Если позже загрузишь новую версию, обнови `href` кнопки в `index.html` и создай новый релиз.
 
 ## Если позже появится домен bitcoinvisuals.pro
 
